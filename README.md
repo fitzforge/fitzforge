@@ -23,12 +23,14 @@ Australian in Stockholm. Open to new roles.
 
 ### More projects
 
-| Project | What it is | Stars | Downloads |
-|---|---|---|---|
-| **[Ultimate Camera Mod](https://github.com/fitzforge/UltimateCameraMod)** | Camera toolkit for Crimson Desert · C# / WPF · [Nexus Mods](https://www.nexusmods.com/crimsondesert/mods/438) | ![Stars](https://img.shields.io/github/stars/fitzforge/UltimateCameraMod?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6) | ![GitHub downloads](https://img.shields.io/github/downloads/fitzforge/UltimateCameraMod/total?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6) ![Nexus downloads](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/fitzforge/8252b6a9bc70cedffb883127f64c8ee6/raw/crimsondesert-438-downloads.json&style=flat-square&label=&color=18181b&logoColor=c9d3e6) |
-| **[Nexus Mod Badges](https://github.com/fitzforge/nexus-mod-badges)** | GitHub Action for live Nexus Mods stats badges | ![Stars](https://img.shields.io/github/stars/fitzforge/nexus-mod-badges?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6) | |
-| **[Reality Nodes](https://github.com/fitzforge/reality_node_runners)** | Node runner onboarding site · Next.js / TypeScript · [live](https://reality-nodes.0xfitz.dev/) | ![Stars](https://img.shields.io/github/stars/fitzforge/reality_node_runners?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6) | |
-| **[Fitz-Homelab](https://github.com/fitzforge/Fitz-Homelab)** | Self-hosted homelab · Docker / Compose | ![Stars](https://img.shields.io/github/stars/fitzforge/Fitz-Homelab?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6) | |
+- **[Ultimate Camera Mod](https://github.com/fitzforge/UltimateCameraMod)**&nbsp;&nbsp;Camera toolkit for Crimson Desert · C# / WPF · [Nexus Mods](https://www.nexusmods.com/crimsondesert/mods/438)<br />
+  ![Stars](https://img.shields.io/github/stars/fitzforge/UltimateCameraMod?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6) ![GitHub downloads](https://img.shields.io/github/downloads/fitzforge/UltimateCameraMod/total?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6) ![Nexus downloads](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/fitzforge/8252b6a9bc70cedffb883127f64c8ee6/raw/crimsondesert-438-downloads.json&style=flat-square&label=&color=18181b&logoColor=c9d3e6)
+- **[Nexus Mod Badges](https://github.com/fitzforge/nexus-mod-badges)**&nbsp;&nbsp;GitHub Action for live Nexus Mods stats badges<br />
+  ![Stars](https://img.shields.io/github/stars/fitzforge/nexus-mod-badges?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6)
+- **[Reality Nodes](https://github.com/fitzforge/reality_node_runners)**&nbsp;&nbsp;Node runner onboarding site · Next.js / TypeScript · [live](https://reality-nodes.0xfitz.dev/)<br />
+  ![Stars](https://img.shields.io/github/stars/fitzforge/reality_node_runners?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6)
+- **[Fitz-Homelab](https://github.com/fitzforge/Fitz-Homelab)**&nbsp;&nbsp;Self-hosted homelab · Docker / Compose<br />
+  ![Stars](https://img.shields.io/github/stars/fitzforge/Fitz-Homelab?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6)
 
 <br />
 
