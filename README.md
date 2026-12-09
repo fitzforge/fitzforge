@@ -1,84 +1,115 @@
-<a href="https://0xfitz.dev"><img src="assets/hero.png" width="100%" alt="0xFitz, online since 2019, and Andrew, open to new roles: a gold F coin and a black-and-white photo side by side, across a dithered planet limb" /></a>
+<div align="center">
 
-<p align="center">
-I build real products with AI agents, in parallel.<br />
-Seven years in Web3 as 0xFitz, with telecom and project management before that.<br />
-Australian in Stockholm. Open to new roles.
-</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&width=500&lines=g'day+%F0%9F%91%8B;Australian+dev+based+in+Sweden;Building+things+that+didn't+exist+yet)
 
-<p align="center">
-<a href="https://0xfitz.dev">0xfitz.dev</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://x.com/0xFitz">X</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:0xFitz@tuta.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.curseforge.com/members/0xfitz">CurseForge</a>
-</p>
+Australian agentic coder based in Sweden. Telecoms infra background, now deep in software and AI.
 
-<br />
 
-### Shipped
+</div>
 
-<a href="https://0xfitz.dev/#work"><img src="assets/work.png" width="100%" alt="Port_: a read-only portfolio tracker for many wallets, built solo in six weeks directing agents in parallel; 31 chains, 170+ protocols, 11 exchanges. Polestar: an open-source leveling guide for WoW: Forever; 1.4m+ downloads, 87 contributors, 264 guides." /></a>
+---
 
-**[Port_](https://getport.app)**&nbsp;&nbsp;[getport.app](https://getport.app) · [docs](https://docs.getport.app)<br />
-**[Polestar](https://polestar.guide)**&nbsp;&nbsp;[CurseForge](https://www.curseforge.com/wow/addons/polestar) · [source](https://github.com/fitzforge/polestar)
+### What I'm into
 
-<br />
+- **Agentic AI** | building with LLMs, autonomous workflows, tool-use systems
+- **Web3** | former content creator (30k), now just building
+- **Gaming** | lifelong gamer, got into modding to give back
+- **Homelab** | self-hosting everything
 
-### More projects
+---
 
-- **[Ultimate Camera Mod](https://github.com/fitzforge/UltimateCameraMod)**&nbsp;&nbsp;Camera toolkit for Crimson Desert · C# / WPF · [Nexus Mods](https://www.nexusmods.com/crimsondesert/mods/438)<br />
-  ![Stars](https://img.shields.io/github/stars/fitzforge/UltimateCameraMod?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6) ![GitHub downloads](https://img.shields.io/github/downloads/fitzforge/UltimateCameraMod/total?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6) ![Nexus downloads](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/fitzforge/8252b6a9bc70cedffb883127f64c8ee6/raw/crimsondesert-438-downloads.json&style=flat-square&label=&color=18181b&logoColor=c9d3e6)
-- **[Nexus Mod Badges](https://github.com/fitzforge/nexus-mod-badges)**&nbsp;&nbsp;GitHub Action for live Nexus Mods stats badges<br />
-  ![Stars](https://img.shields.io/github/stars/fitzforge/nexus-mod-badges?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6)
-- **[Reality Nodes](https://github.com/fitzforge/reality_node_runners)**&nbsp;&nbsp;Node runner onboarding site · Next.js / TypeScript · [live](https://reality-nodes.0xfitz.dev/)<br />
-  ![Stars](https://img.shields.io/github/stars/fitzforge/reality_node_runners?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6)
-- **[Fitz-Homelab](https://github.com/fitzforge/Fitz-Homelab)**&nbsp;&nbsp;Self-hosted homelab · Docker / Compose<br />
-  ![Stars](https://img.shields.io/github/stars/fitzforge/Fitz-Homelab?style=flat-square&label=&color=18181b&logo=github&logoColor=c9d3e6)
+### Projects
 
-<br />
+| Project | Description | Stars | Downloads |
+|---------|-------------|-------|-----------|
+| **[Fitz-Homelab](https://github.com/fitzforge/Fitz-Homelab)** | Self-hosted homelab · Docker / Compose | ![Stars](https://img.shields.io/github/stars/fitzforge/Fitz-Homelab?style=flat&label=) | — |
+| **[Reality Nodes](https://github.com/fitzforge/reality_node_runners)** | Node runner onboarding site · Next.js / TypeScript | ![Stars](https://img.shields.io/github/stars/fitzforge/reality_node_runners?style=flat&label=) | [Live](https://reality-nodes.0xfitz.dev/) |
+| **[Ultimate Camera Mod](https://github.com/fitzforge/UltimateCameraMod)** | Camera toolkit for Crimson Desert · C# / WPF | ![Stars](https://img.shields.io/github/stars/fitzforge/UltimateCameraMod?style=flat&label=) | ![GitHub](https://img.shields.io/github/downloads/fitzforge/UltimateCameraMod/total?style=flat&label=&logo=github) ![Nexus](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/fitzforge/8252b6a9bc70cedffb883127f64c8ee6/raw/crimsondesert-438-downloads.json&style=flat&label=) |
+| **[Polestar](https://github.com/fitzforge/polestar)** | WoW: Forever leveling guide addon with simulated 1-60 routes · Lua / JavaScript | ![Stars](https://img.shields.io/github/stars/fitzforge/polestar?style=flat&label=) | ![CurseForge](https://img.shields.io/curseforge/dt/1744437?style=flat&label=&logo=curseforge&logoColor=white) ![GitHub](https://img.shields.io/github/downloads/fitzforge/polestar/total?style=flat&label=&logo=github) |
+| **[Nexus Mod Badges](https://github.com/fitzforge/nexus-mod-badges)** | GitHub Action for live Nexus Mods stats badges | ![Stars](https://img.shields.io/github/stars/fitzforge/nexus-mod-badges?style=flat&label=) | — |
+
+---
 
 ### Stack
 
-Claude Code and Codex, running agents in parallel · MCP · TypeScript and React · Python · Docker and Linux · Ansible
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=flat&logo=shadcnui&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH-000000?style=flat&logo=openssh&logoColor=white)
+![LZ4](https://img.shields.io/badge/LZ4-2C2D72?style=flat&logoColor=white)
+![Cryptography](https://img.shields.io/badge/Cryptography-000000?style=flat&logo=letsencrypt&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white)
+![Win11](https://img.shields.io/badge/Win11-0078D4?style=flat&logo=microsoft&logoColor=white)
+![Omarchy](https://img.shields.io/badge/Omarchy-1a1a2e?style=flat&logo=archlinux&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![GrapheneOS](https://img.shields.io/badge/GrapheneOS-0A1A2F?style=flat&logo=grapheneos&logoColor=white)
+![Steam](https://img.shields.io/badge/Steam-000000?style=flat&logo=steam&logoColor=white)
+![Terminus](https://img.shields.io/badge/Terminus-242424?style=flat&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=FF9900)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white)
+![Ethers.js](https://img.shields.io/badge/Ethers.js-2535a0?style=flat&logo=ethers&logoColor=white)
+![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=flat&logo=web3dotjs&logoColor=white)
+![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat&logo=hardhat&logoColor=black)
+![Foundry](https://img.shields.io/badge/Foundry-1C1C1C?style=flat&logoColor=white)
+![Alchemy](https://img.shields.io/badge/Alchemy-363FF9?style=flat&logo=alchemy&logoColor=white)
+![Infura](https://img.shields.io/badge/Infura-FF5833?style=flat&logo=infura&logoColor=white)
 
-<details>
-<summary>Everything I use</summary>
-<br />
+### Homelab
 
-![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=c9d3e6) ![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=c9d3e6) ![C#](https://img.shields.io/badge/C%23-18181b?style=flat-square&logo=csharp&logoColor=c9d3e6) ![.NET](https://img.shields.io/badge/.NET-18181b?style=flat-square&logo=dotnet&logoColor=c9d3e6) ![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=c9d3e6) ![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs&logoColor=c9d3e6) ![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=c9d3e6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=c9d3e6) ![shadcn/ui](https://img.shields.io/badge/shadcn/ui-18181b?style=flat-square&logo=shadcnui&logoColor=c9d3e6) ![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=c9d3e6) ![Git](https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=c9d3e6) ![GitHub](https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=c9d3e6) ![Nginx](https://img.shields.io/badge/Nginx-18181b?style=flat-square&logo=nginx&logoColor=c9d3e6) ![Cloudflare](https://img.shields.io/badge/Cloudflare-18181b?style=flat-square&logo=cloudflare&logoColor=c9d3e6) ![SSH](https://img.shields.io/badge/SSH-18181b?style=flat-square&logo=openssh&logoColor=c9d3e6) ![LZ4](https://img.shields.io/badge/LZ4-18181b?style=flat-square&logoColor=c9d3e6) ![Cryptography](https://img.shields.io/badge/Cryptography-18181b?style=flat-square&logo=letsencrypt&logoColor=c9d3e6) ![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=c9d3e6) ![Ansible](https://img.shields.io/badge/Ansible-18181b?style=flat-square&logo=ansible&logoColor=c9d3e6) ![Tailscale](https://img.shields.io/badge/Tailscale-18181b?style=flat-square&logo=tailscale&logoColor=c9d3e6) ![Win11](https://img.shields.io/badge/Win11-18181b?style=flat-square&logo=microsoft&logoColor=c9d3e6) ![Omarchy](https://img.shields.io/badge/Omarchy-18181b?style=flat-square&logo=archlinux&logoColor=c9d3e6) ![Android](https://img.shields.io/badge/Android-18181b?style=flat-square&logo=android&logoColor=c9d3e6) ![GrapheneOS](https://img.shields.io/badge/GrapheneOS-18181b?style=flat-square&logo=grapheneos&logoColor=c9d3e6) ![Steam](https://img.shields.io/badge/Steam-18181b?style=flat-square&logo=steam&logoColor=c9d3e6) ![Terminus](https://img.shields.io/badge/Terminus-18181b?style=flat-square&logoColor=c9d3e6) ![Claude Code](https://img.shields.io/badge/Claude_Code-18181b?style=flat-square&logo=anthropic&logoColor=c9d3e6) ![Cursor](https://img.shields.io/badge/Cursor-18181b?style=flat-square&logo=cursor&logoColor=c9d3e6) ![Vercel](https://img.shields.io/badge/Vercel-18181b?style=flat-square&logo=vercel&logoColor=c9d3e6) ![AWS](https://img.shields.io/badge/AWS-18181b?style=flat-square&logo=amazonaws&logoColor=c9d3e6) ![Solidity](https://img.shields.io/badge/Solidity-18181b?style=flat-square&logo=solidity&logoColor=c9d3e6) ![Ethereum](https://img.shields.io/badge/Ethereum-18181b?style=flat-square&logo=ethereum&logoColor=c9d3e6) ![Ethers.js](https://img.shields.io/badge/Ethers.js-18181b?style=flat-square&logo=ethers&logoColor=c9d3e6) ![Web3.js](https://img.shields.io/badge/Web3.js-18181b?style=flat-square&logo=web3dotjs&logoColor=c9d3e6) ![Hardhat](https://img.shields.io/badge/Hardhat-18181b?style=flat-square&logo=hardhat&logoColor=c9d3e6) ![Foundry](https://img.shields.io/badge/Foundry-18181b?style=flat-square&logoColor=c9d3e6) ![Alchemy](https://img.shields.io/badge/Alchemy-18181b?style=flat-square&logo=alchemy&logoColor=c9d3e6) ![Infura](https://img.shields.io/badge/Infura-18181b?style=flat-square&logo=infura&logoColor=c9d3e6)
+**Media**&nbsp;&nbsp;
+![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat&logo=jellyfin&logoColor=white)
+![Sonarr](https://img.shields.io/badge/Sonarr-2196F3?style=flat&logo=sonarr&logoColor=white)
+![Radarr](https://img.shields.io/badge/Radarr-FFC230?style=flat&logo=radarr&logoColor=black)
+![Bazarr](https://img.shields.io/badge/Bazarr-9B59B6?style=flat&logo=bazarr&logoColor=white)
+![Jellyseerr](https://img.shields.io/badge/Jellyseerr-B298F0?style=flat&logo=jellyseerr&logoColor=white)
+![Prowlarr](https://img.shields.io/badge/Prowlarr-FFA500?style=flat&logo=prowlarr&logoColor=white)
+![qBittorrent](https://img.shields.io/badge/qBittorrent-2F67BA?style=flat&logo=qbittorrent&logoColor=white)
+![SABnzbd](https://img.shields.io/badge/SABnzbd-EEAD00?style=flat&logo=sabnzbd&logoColor=black)
+![nzb360](https://img.shields.io/badge/nzb360-5C6BC0?style=flat&logoColor=white)
+![Recyclarr](https://img.shields.io/badge/Recyclarr-47C5FB?style=flat&logoColor=white)
+![FlareSolverr](https://img.shields.io/badge/FlareSolverr-E34F26?style=flat&logoColor=white)
+![Requestrr](https://img.shields.io/badge/Requestrr-5865F2?style=flat&logo=discord&logoColor=white)
 
-</details>
+**Cloud & Docs**&nbsp;&nbsp;
+![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=flat&logo=nextcloud&logoColor=white)
+![Immich](https://img.shields.io/badge/Immich-4250AF?style=flat&logo=immich&logoColor=white)
+![Paperless-ngx](https://img.shields.io/badge/Paperless--ngx-17541f?style=flat&logo=paperlessngx&logoColor=white)
 
-<details>
-<summary>Homelab</summary>
+**Network & Security**&nbsp;&nbsp;
+![AdGuard Home](https://img.shields.io/badge/AdGuard_Home-68BC71?style=flat&logo=adguard&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white)
+![Vaultwarden](https://img.shields.io/badge/Vaultwarden-175DDC?style=flat&logo=bitwarden&logoColor=white)
 
-**Media**<br />
-![Jellyfin](https://img.shields.io/badge/Jellyfin-18181b?style=flat-square&logo=jellyfin&logoColor=c9d3e6)
-![Sonarr](https://img.shields.io/badge/Sonarr-18181b?style=flat-square&logo=sonarr&logoColor=c9d3e6)
-![Radarr](https://img.shields.io/badge/Radarr-18181b?style=flat-square&logo=radarr&logoColor=c9d3e6)
-![Bazarr](https://img.shields.io/badge/Bazarr-18181b?style=flat-square&logo=bazarr&logoColor=c9d3e6)
-![Jellyseerr](https://img.shields.io/badge/Jellyseerr-18181b?style=flat-square&logo=jellyseerr&logoColor=c9d3e6)
-![Prowlarr](https://img.shields.io/badge/Prowlarr-18181b?style=flat-square&logo=prowlarr&logoColor=c9d3e6)
-![qBittorrent](https://img.shields.io/badge/qBittorrent-18181b?style=flat-square&logo=qbittorrent&logoColor=c9d3e6)
-![SABnzbd](https://img.shields.io/badge/SABnzbd-18181b?style=flat-square&logo=sabnzbd&logoColor=c9d3e6)
-![nzb360](https://img.shields.io/badge/nzb360-18181b?style=flat-square&logoColor=c9d3e6)
-![Recyclarr](https://img.shields.io/badge/Recyclarr-18181b?style=flat-square&logoColor=c9d3e6)
-![FlareSolverr](https://img.shields.io/badge/FlareSolverr-18181b?style=flat-square&logoColor=c9d3e6)
-![Requestrr](https://img.shields.io/badge/Requestrr-18181b?style=flat-square&logo=discord&logoColor=c9d3e6)
+**Infra**&nbsp;&nbsp;
+![TrueNAS](https://img.shields.io/badge/TrueNAS-0095D5?style=flat&logo=truenas&logoColor=white)
+![Portainer](https://img.shields.io/badge/Portainer-13BEF9?style=flat&logo=portainer&logoColor=white)
+![Duplicati](https://img.shields.io/badge/Duplicati-2CD1F9?style=flat&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Valkey](https://img.shields.io/badge/Valkey-FF6600?style=flat&logoColor=white)
 
-**Cloud & Docs**<br />
-![Nextcloud](https://img.shields.io/badge/Nextcloud-18181b?style=flat-square&logo=nextcloud&logoColor=c9d3e6)
-![Immich](https://img.shields.io/badge/Immich-18181b?style=flat-square&logo=immich&logoColor=c9d3e6)
-![Paperless-ngx](https://img.shields.io/badge/Paperless--ngx-18181b?style=flat-square&logo=paperlessngx&logoColor=c9d3e6)
+---
 
-**Network & Security**<br />
-![AdGuard Home](https://img.shields.io/badge/AdGuard_Home-18181b?style=flat-square&logo=adguard&logoColor=c9d3e6)
-![Tailscale](https://img.shields.io/badge/Tailscale-18181b?style=flat-square&logo=tailscale&logoColor=c9d3e6)
-![Vaultwarden](https://img.shields.io/badge/Vaultwarden-18181b?style=flat-square&logo=bitwarden&logoColor=c9d3e6)
+<div align="center">
 
-**Infra**<br />
-![TrueNAS](https://img.shields.io/badge/TrueNAS-18181b?style=flat-square&logo=truenas&logoColor=c9d3e6)
-![Portainer](https://img.shields.io/badge/Portainer-18181b?style=flat-square&logo=portainer&logoColor=c9d3e6)
-![Duplicati](https://img.shields.io/badge/Duplicati-18181b?style=flat-square&logoColor=c9d3e6)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=c9d3e6)
-![Redis](https://img.shields.io/badge/Redis-18181b?style=flat-square&logo=redis&logoColor=c9d3e6)
-![Valkey](https://img.shields.io/badge/Valkey-18181b?style=flat-square&logoColor=c9d3e6)
+[![X](https://img.shields.io/badge/@0xFitz-000000?style=flat&logo=x&logoColor=white)](https://x.com/0xFitz)&nbsp;&nbsp;
+[![Nexus Mods](https://img.shields.io/badge/Nexus_Mods-DA8E35?style=flat&logo=nexusmods&logoColor=white)](https://www.nexusmods.com/crimsondesert/mods/438)
 
-</details>
+</div>
